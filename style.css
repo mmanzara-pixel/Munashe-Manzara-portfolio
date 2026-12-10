@@ -1,0 +1,71 @@
+/* Styling the body of the page */
+body{
+    background-color: #e2e8f0;
+    font-weight: 500;
+    font-size: medium;
+    font-family: 'Inter', sans-serif;
+}
+
+
+/*  Make the header a horizontal Flex row */
+.theader {
+    display: flex;
+    justify-content: space-between; /* Pushes name left, nav center, CV button right */
+     align-items: center;            /* Vertically aligns all items in the middle */
+    padding: 1rem 2rem;
+        background-color: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+/*  Make the <ul> list display its <li> items in a horizontal row */
+.nav-bar ul {
+display: flex;
+list-style: none;               /* Removes bullet points */
+gap: 1.5rem;                    /* Adds spacing between links */
+margin: 0;
+padding: 0;
+    }
+
+.theader a {
+text-decoration: none;
+color: #1e293b;
+font-weight: 500;
+font-size: larger;
+    }
+
+.theader a:hover {
+color: #1d4ed8;
+    }
+
+/* A style for the main section */
+main{
+    padding: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.card{
+    background-color: white;
+    padding: 1.75rem;
+    border-radius: 5px;
+    box-shadow: #e2e8f0;
+}
+
+.scard{
+    background-color: white;
+    padding: 1.75rem;
+    border-radius: 5px;
+    box-shadow: #e2e8f0;
+    max-width: 700px;
+}
+.projects{
+    display: flex;
+    justify-content: center;
+    max-width: fit-content;
+
+}
+.projects:hover{
+    transform: translate(-4);
+    box-shadow: 10px 20px 0 rgba(12, 23, 10, 0.1);
+}
